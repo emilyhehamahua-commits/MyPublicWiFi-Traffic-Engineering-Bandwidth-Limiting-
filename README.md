@@ -50,3 +50,11 @@ This project demonstrates how MyPublicWiFi can be used to apply static bandwidth
 - Windows
 - Internet Speed Test
 - GitHub
+
+## 10. References
+
+1. **Official MyPublicWiFi Website:**  
+   https://mypublicwifi.com/publicwifi/en/index.html
+
+2. **MyPublicWiFi Documentation:**  
+   https://mypublicwifi.com/publicwifi/en/index.html
